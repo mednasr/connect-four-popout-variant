@@ -13,9 +13,9 @@
   "dependencies": {
     "@angular/animations": "~9.1.6",
     "@angular/cdk": "^9.2.4",
-    "@angular/common": "~9.1.6",
-    "@angular/compiler": "~9.1.6",
-    "@angular/core": "~9.1.6",
+    "@angular/common": "~19.2.16",
+    "@angular/compiler": "~19.2.18",
+    "@angular/core": "~19.2.20",
     "@angular/forms": "~9.1.6",
     "@angular/material": "^9.2.4",
     "@angular/platform-browser": "~9.1.6",
@@ -34,8 +34,8 @@
     "zone.js": "~0.10.2"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~0.901.5",
-    "@angular/cli": "~9.1.5",
+    "@angular-devkit/build-angular": "~21.2.3",
+    "@angular/cli": "~21.2.3",
     "@angular/compiler-cli": "~9.1.6",
     "@types/jasmine": "~3.5.0",
     "@types/jasminewd2": "~2.0.3",
@@ -43,7 +43,7 @@
     "codelyzer": "^5.1.2",
     "jasmine-core": "~3.5.0",
     "jasmine-spec-reporter": "~4.2.1",
-    "karma": "~5.0.0",
+    "karma": "~6.4.4",
     "karma-chrome-launcher": "~3.1.0",
     "karma-coverage-istanbul-reporter": "~2.1.0",
     "karma-jasmine": "~3.0.1",
